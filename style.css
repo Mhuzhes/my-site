@@ -12,6 +12,13 @@ margin-left: 15px;
 text-decoration: none;
 }
 
+nav a:hover{
+    color: red;
+}
+
+nav{
+    display: flex;
+}
 
 .hero{
     display: flex;
@@ -34,18 +41,28 @@ button{
 
 .about{
     padding: 60px 20px;
-    background-color: blue;
+    background-color: rgba(67, 49, 10, 0.8);
     }
-
+.about h2{
+    background-color: blueviolet;
+    max-width: fit-content;
+    border-radius: 4px;
+    
+}
     .about-container{
         display: flex;
+        flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 30px;
+        gap: 10px;
         max-width: 1000px;
         margin: 0 auto;
     }
 
+    .about-container P{
+        font-weight: bold;
+        color: chartreuse;
+    }
     .about-image img{
         width: 300px;
         border-radius: 10px;
@@ -53,12 +70,14 @@ button{
 
     .about-text{
         flex: 1;
+        margin-bottom: 20px;
 
     }
 
     .features{
         padding: 10px 20px;
         text-align: center;
+        background-color: aquamarine;
     }
 
     .features-container{
@@ -67,6 +86,7 @@ button{
         max-width: 1000px;
         margin: 40px 0 auto;
         display: flex;
+
     }
 
      .features-card{
